@@ -28,7 +28,7 @@
 ### 🎮 Beyond Coding
 - 🌍 Survival and building in **Minecraft**.
 - ⚔️ Having fun and push rank in **Mobile Legends**.
-- 🎨 Trying to create an animation
+- 🎨 Trying to create an animation in **Aseprite**.
 
 ---
 
