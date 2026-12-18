@@ -17,7 +17,7 @@
 </p>
 
 ### 🛠️ Tech Stack & Tools
-- **Programming Languages:** Python, JavaScript (little), Golang (newbie)
+- **Programming Languages:** Python, JavaScript (little), Golang (newbie), Rust (trying)
 - **Web Development:** HTML5, CSS3
 - **Tools:** VS Code, Discord API, Arduino IDE
 
