@@ -19,7 +19,7 @@
 ### 🛠️ Tech Stack & Tools
 - **Programming Languages:** Python, JavaScript (little), Golang (newbie), Rust (trying)
 - **Web Development:** HTML5, CSS3
-- **Tools:** VS Code, Discord API, Arduino IDE
+- **Tools:** VS Code
 
 ### 📋 Project
 - **Personal Project:** [Building interactive Discord bots](https://github.com/hussainalimahmud/discord-bot-system-ROZON-demo) (ongoing), [IoT-based RC car](https://github.com/hussainalimahmud/Rozorc_stable)
